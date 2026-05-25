@@ -1,0 +1,24 @@
+{
+  "project": "Aurora Skincare — spring launch",
+  "style": "soft natural light, pastel palette, editorial product photography, shot on 35mm",
+  "imageModel": "fal-ai/flux/dev",
+  "videoModel": "fal-ai/kling-video/v1.6/standard/image-to-video",
+  "shots": [
+    {
+      "id": "hero",
+      "prompt": "a frosted-glass serum bottle on a marble ledge with long morning shadows",
+      "animate": true,
+      "motion": "slow push-in, dust motes drifting through the light"
+    },
+    {
+      "id": "texture",
+      "prompt": "an extreme macro of a cream swatch with a single dewy highlight"
+    },
+    {
+      "id": "lifestyle",
+      "prompt": "the same bottle held in soft hands beside a sunlit window",
+      "animate": true,
+      "motion": "gentle tilt, light flickering across the glass"
+    }
+  ]
+}

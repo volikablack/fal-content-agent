@@ -1,0 +1,20 @@
+{
+  "project": "Aurora Skincare — spring launch",
+  "createdAt": "2026-05-25T12:00:00.000Z",
+  "assets": [
+    {
+      "shotId": "hero",
+      "image": "https://v3.fal.media/files/example/hero-frame.png",
+      "video": "https://v3.fal.media/files/example/hero-clip.mp4"
+    },
+    {
+      "shotId": "texture",
+      "image": "https://v3.fal.media/files/example/texture-frame.png"
+    },
+    {
+      "shotId": "lifestyle",
+      "image": "https://v3.fal.media/files/example/lifestyle-frame.png",
+      "video": "https://v3.fal.media/files/example/lifestyle-clip.mp4"
+    }
+  ]
+}
